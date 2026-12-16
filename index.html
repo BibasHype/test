@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#241f20">
+  <title>ANONYMVIBES Loyalty</title>
+  <style>
+    :root { color-scheme: dark; font-family: 'Segoe UI', Arial, sans-serif; color: #f5f2e7; background: #241f20; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .shell { width: min(100% - 2.5rem, 67rem); margin-inline: auto; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding-block: 1.25rem; border-bottom: 1px solid #6f565d; }
+    .brand { font-size: clamp(1rem, 3vw, 1.4rem); font-weight: 850; letter-spacing: -.04em; }
+    .preview { margin: 0; color: #f1abba; font-size: .875rem; }
+    main { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 5rem); align-items: center; padding-block: clamp(2rem, 6vw, 5rem); }
+    .label { margin: 0 0 .9rem; color: #f1abba; font-size: .875rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+    h1 { margin: 0; font-size: clamp(3.55rem, 8.4vw, 6.6rem); font-weight: 900; letter-spacing: -.065em; line-height: .96; }
+    h1 span { color: #df8da3; }
+    p { line-height: 1.5; }
+    .reward { margin: 1rem 0 0; font-size: clamp(1.15rem, 2.7vw, 1.55rem); font-weight: 700; }
+    .intro { max-width: 31ch; margin: .65rem 0 1.6rem; color: #e4d5d9; font-size: 1.05rem; }
+    .primary { display: inline-flex; align-items: center; min-height: 3rem; padding: .65rem 1.1rem; border-radius: .35rem; background: #df8da3; color: #241f20; font-weight: 700; text-decoration: none; }
+    .primary:focus-visible { outline: 2px solid #f5f2e7; outline-offset: 4px; }
+    .primary:hover { background: #f1abba; }
+    figure { margin: 0; }
+    figure img { display: block; width: 100%; height: auto; max-width: 29rem; margin-inline: auto; border-radius: .75rem; }
+    @media (max-width: 42rem) {
+      main { grid-template-columns: 1fr; gap: 1.6rem; }
+      .primary { width: 100%; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <span class="brand">ANONYMVIBES</span>
+    <p class="preview">Signup preview</p>
+  </header>
+  <main class="shell">
+    <section id="offer" aria-labelledby="offer-title">
+      <p class="label">Loyalty card</p>
+      <h1 id="offer-title">50% <span>OFF</span></h1>
+      <p class="reward">Your next item priced up to 400 DH</p>
+      <p class="intro">Start with 2 free stamps. Buy 5 items to unlock your reward.</p>
+      <a class="primary" href="card.html">Get my loyalty card</a>
+    </section>
+    <figure>
+      <img src="ANONYMVIBES-loyalty-card.png" width="900" height="1080" alt="ANONYMVIBES loyalty card preview with two filled stamp spots and five empty spots.">
+    </figure>
+  </main>
+</body>
+</html>
